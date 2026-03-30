@@ -89,8 +89,8 @@ def main():
     )
     parser.add_argument(
         "-m", "--model",
-        default="qwen3.5:cloud",
-        help="Ollama model to use (default: qwen3.5:cloud)"
+        default="minimax-m2.7:cloud",
+        help="Ollama model to use (default: minimax-m2.7:cloud)"
     )
     parser.add_argument(
         "-v", "--verbose",
