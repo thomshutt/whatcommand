@@ -1,0 +1,3 @@
+#!/bin/bash
+# Wrapper script to run whatcommand.py
+exec python3 "$(dirname "$0")/whatcommand.py" "$@"
